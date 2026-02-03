@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Halwa.id — Kurma Premium untuk Ramadhan</title>
+
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="container nav">
+    <div class="logo">
+      <img src="images/logohalwa.png" alt="Halwa.id Logo">
+    </div>
+    <a href="#order" class="nav-cta">Order</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero fade-up">
+  <div class="container hero-wrap">
+    <h1>
+      Kurma Premium<br>
+      <span>Untuk Setiap Hari & Ramadhan</span>
+    </h1>
+    <p>
+      Pilihan kurma berkualitas tinggi, manis alami,
+      segar, dan penuh keberkahan.
+    </p>
+    <a href="#produk" class="btn-primary">Lihat Produk</a>
+  </div>
+</section>
+
+<!-- VALUE -->
+<section class="value">
+  <div class="container value-grid">
+    <div class="value-card fade-up">
+      <h3>🌿 Premium Quality</h3>
+      <p>Kurma pilihan terbaik, diseleksi dengan standar tinggi.</p>
+    </div>
+    <div class="value-card fade-up delay-1">
+      <h3>🕌 Ramadhan Ready</h3>
+      <p>Sempurna untuk sahur, berbuka, dan berbagi.</p>
+    </div>
+    <div class="value-card fade-up delay-2">
+      <h3>🎁 Hampers Eksklusif</h3>
+      <p>Desain elegan, cocok untuk hadiah istimewa.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUK -->
+<section id="produk" class="produk">
+  <div class="container">
+    <h2 class="section-title fade-up">Produk Unggulan</h2>
+
+    <div class="produk-grid">
+      <div class="produk-card fade-up">
+        <div class="produk-img">
+    <img src="images/sukari.png" alt="Halwa Sukari Premium">
+  </div>
+        <h4>Halwa Sukari Premium</h4>
+        <p>Manis lembut, favorit keluarga.</p>
+      </div>
+
+      <div class="produk-card fade-up deslay-1">
+        <div class="produk-img">
+    <img src="images/tunisia.png" alt="Halwa Tunisia Premium">
+  </div>
+        <h4>Halwa Tunisia Premium</h4>
+        <p>Tekstur chewy, rasa khas.</p>
+      </div>
+
+      <div class="produk-card fade-up delay-2">
+        <div class="produk-img">
+    <img src="images/ajwa.png" alt="Halwa Ajwa Premium">
+  </div>
+        <h4>Halwa Ajwa Premium</h4>
+        <p>Kurma sunnah penuh manfaat.</p>
+      </div>
+
+      <div class="produk-card fade-up delay-3">
+        <div class="produk-img">
+    <img src="images/khalas.png" alt="Halwa Khalas Premium">
+  </div>
+        <h4>Halwa Khalas Premium</h4>
+        <p>Manis seimbang & elegan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HAMPERS -->
+<section class="hampers">
+  <div class="hampers-card">
+  <div class="image-wrapper">
+    <img src="images/hampers.png" alt="Hampers Kurma Premium">
+    <span class="badge">Limited</span>
+  </div>
+
+  <div class="hampers-content">
+    <h3>Hampers Kurma Premium</h3>
+    <p>Hadiah elegan untuk keluarga, sahabat, dan relasi bisnis.</p>
+    <a href="https://wa.me/6288287996240?text=Halo%20Halwa.id,%0ASaya%20ingin%20pesan%20Hampers%20Kurma%20Premium.%0AMohon%20info%20detailnya.%20Terima%20kasih." class="btn-order">Pesan Hampers</a>
+  </div>
+</div>
+
+</section>
+
+<!-- CTA -->
+<section id="order" class="cta fade-up">
+  <div class="container">
+    <h2>Siap Menyambut Ramadhan?</h2>
+    <p>Pesan kurma premium Halwa sekarang.</p>
+    <a href="https://wa.me/6288287996240?text=Halo%20Halwa.id,%0ASaya%20ingin%20meminta%20pricelist%20Kurma%20Premium.%0ATerima%20kasih." class="btn-primary btn-whatsapp">Order via WhatsApp</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  © 2026 Halwa.id — Soal kurma? Halwa solusinya!
+</footer>
+
+<script>
+  if ('scrollRestoration' in history) {
+    history.scrollRestoration = 'manual';
+  }
+
+  window.addEventListener('load', () => {
+    document.body.style.scrollBehavior = 'auto';
+    window.scrollTo({ top: 0, left: 0 });
+  });
+</script>
+
+<script>
+  // Paksa browser tidak mengingat scroll
+  if ('scrollRestoration' in history) {
+    history.scrollRestoration = 'manual';
+  }
+
+  // HAPUS HASH (#) DARI URL
+  if (window.location.hash) {
+    history.replaceState(
+      null,
+      null,
+      window.location.pathname + window.location.search
+    );
+  }
+
+  // Paksa ke paling atas
+  window.addEventListener('load', function () {
+    setTimeout(() => {
+      window.scrollTo(0, 0);
+    }, 0);
+  });
+</script>
+
+</body>
+</html>
